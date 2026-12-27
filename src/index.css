@@ -1,19 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap');
 
 :root {
-  --navy-950: #070F1A;
-  --navy-900: #0C1A2B;
-  --navy-800: #13263D;
-  --navy-700: #1D3554;
-  --gold: #C4A266;
-  --gold-light: #DCC59A;
-  --gold-dark: #9C7C45;
+  --navy-950: #081C17;
+  --navy-900: #0F2E27;
+  --navy-800: #173D34;
+  --navy-700: #21503F;
+  --gold: #D39A70;
+  --gold-light: #E3B894;
+  --gold-dark: #A05F35;
   --ivory: #F8F6F1;
   --paper: #FFFFFF;
   --line: #E7E2D8;
-  --ink: #18222F;
-  --muted: #5B6676;
-  --muted-light: #A9B4C2;
+  --ink: #16241F;
+  --muted: #5C6A64;
+  --muted-light: #AEBBB4;
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -92,7 +92,7 @@ button { cursor: pointer; background: none; border: 0; }
 .btn svg { transition: transform .35s var(--ease); }
 .btn:hover svg { transform: translateX(3px); }
 .btn-gold { background: var(--gold); color: var(--navy-950); }
-.btn-gold:hover { background: var(--gold-light); box-shadow: 0 12px 28px -10px rgba(196,162,102,.6); }
+.btn-gold:hover { background: var(--gold-light); box-shadow: 0 12px 28px -10px rgba(211,154,112,.6); }
 .btn-ghost { border-color: rgba(255,255,255,.3); color: #fff; }
 .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
 .btn-block { width: 100%; }

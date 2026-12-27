@@ -62,10 +62,10 @@ function Navbar() {
     <header className={`navbar ${scrolled ? 'scrolled' : ''} ${open ? 'menu-open' : ''}`}>
       <div className="container navbar-inner">
         <a href="#top" className="brand" onClick={close} aria-label="Ana sayfa">
-          <span className="brand-mark">A</span>
+          <img className="brand-logo" src="/sembol-acik.svg" alt="" width="592" height="470" />
           <span className="brand-text">
             <span className="brand-name">Av. Barkın Alaçam</span>
-            <span className="brand-sub">Avukatlık &amp; Arabuluculuk</span>
+            <span className="brand-sub">Alaçam Hukuk Bürosu</span>
           </span>
         </a>
 
@@ -289,7 +289,7 @@ function About() {
           <p>
             Meslek hayatına KATILIM Hukuk Bürosu’nda başlamış, ardından 16 yılı aşkın süre
             ÖZGÜL Hukuk Bürosu’nda ticari, gayrimenkul ve aile hukuku alanlarında çok sayıda
-            dosya yürütmüştür. 2020 yılında Alaçam Avukatlık ve Arabuluculuk Bürosu’nu
+            dosya yürütmüştür. 2020 yılında Alaçam Hukuk Bürosu’nu
             kurmuştur.
           </p>
           <p>
@@ -531,9 +531,8 @@ function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <span className="brand-mark">A</span>
+            <img className="footer-logo" src="/logo-acik.svg" alt="Alaçam Hukuk Bürosu" width="760" height="750" loading="lazy" />
             <div>
-              <strong>Alaçam Avukatlık ve Arabuluculuk Bürosu</strong>
               <span>Kartal / İstanbul</span>
             </div>
           </div>
@@ -548,7 +547,7 @@ function Footer() {
           danışmanız önerilir.
         </p>
         <div className="footer-bottom">
-          <span>© {year} Alaçam Avukatlık ve Arabuluculuk Bürosu. Tüm hakları saklıdır.</span>
+          <span>© {year} Alaçam Hukuk Bürosu. Tüm hakları saklıdır.</span>
           <span>Web tasarım: C. Balkı GEMİRTER</span>
         </div>
       </div>
